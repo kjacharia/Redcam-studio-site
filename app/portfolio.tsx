@@ -12,6 +12,13 @@ export default function Portfolio({catalog,view="home",preview=false}:{catalog:C
  const weddingFilms=projects.flatMap(p=>p.media.filter(m=>m.kind==="video").map(m=>({project:p,media:m})));
  // Preserve the requested wedding film order.
  const weddingFilmRows=[["A51"],["A48","W01"],["W02","W03","W04"],["W05"],["A49","W06"],["A50"]];
+ type WeddingFilm=(typeof weddingFilms)[number];
+ const curatedFilmRows=weddingFilmRows.map((row,index)=>({key:row.join("-"),className:index===1?"wedding-film-row-portraits":index===2?"wedding-film-row-feature":"",films:row.map(id=>weddingFilms.find(({media:m})=>m.id===id)).filter((item):item is WeddingFilm=>Boolean(item))}));
+ // Films added later (for example through the studio editor) follow the curated rows, two per row, in catalog order.
+ const curatedFilmIds=new Set(weddingFilmRows.flat());
+ const addedFilms=weddingFilms.filter(({media:m})=>!curatedFilmIds.has(m.id));
+ const addedFilmRows=Array.from({length:Math.ceil(addedFilms.length/2)},(_,i)=>addedFilms.slice(i*2,i*2+2)).map(films=>({key:films.map(({media:m})=>m.id).join("-"),className:"wedding-film-row-added",films}));
+ const weddingFilmLayout=[...curatedFilmRows,...addedFilmRows].filter(row=>row.films.length>0);
  const label=(c:Category)=>catalog.settings.categoryLabels?.[c]||c;
  useEffect(()=>{const prefers=window.matchMedia("(prefers-reduced-motion: reduce)").matches;if(prefers){setPaused(true);video.current?.pause();}},[]);
  useEffect(()=>{
@@ -83,8 +90,8 @@ export default function Portfolio({catalog,view="home",preview=false}:{catalog:C
    {view==="weddings"&&projects.length>0?<div className="wedding-gallery">
     <div className="wedding-photo-grid">{weddingPhotos.map(({project,media:m})=><figure key={m.id} className="wedding-tile"><button className="photo" aria-label={`View ${m.alt}`} onClick={()=>setLightbox(media.indexOf(m))}><img src={m.src} alt={m.alt} loading="lazy" decoding="async"/></button><figcaption>{project.title}</figcaption></figure>)}</div>
     {weddingFilms.length>0&&<section className="wedding-film-section"><h2>WEDDING FILMS</h2>
-     {weddingFilmRows.map((row,index)=><div key={row.join("-")} className={`wedding-film-row ${index===1?"wedding-film-row-portraits":index===2?"wedding-film-row-feature":""}`}>
-      {row.map(id=>weddingFilms.find(({media:m})=>m.id===id)).filter((item):item is (typeof weddingFilms)[number]=>Boolean(item)).map(({project,media:m})=><figure key={m.id} className="wedding-film"><div className="film"><video controls playsInline preload="none" poster={m.poster}><source src={m.src} type="video/mp4"/></video></div><figcaption>{project.title}</figcaption></figure>)}
+     {weddingFilmLayout.map(row=><div key={row.key} className={`wedding-film-row ${row.className}`}>
+      {row.films.map(({project,media:m})=><figure key={m.id} className="wedding-film" style={row.className==="wedding-film-row-added"&&m.width&&m.height?{width:`min(100%, calc(85svh * ${m.width} / ${m.height}))`}:undefined}><div className="film" style={row.className==="wedding-film-row-added"&&m.width&&m.height?{aspectRatio:`${m.width}/${m.height}`}:undefined}><video controls playsInline preload="none" poster={m.poster}><source src={m.src} type="video/mp4"/></video></div><figcaption>{project.title}</figcaption></figure>)}
      </div>)}
     </section>}
 

@@ -42,6 +42,9 @@
 .wedding-film-row-portraits .film{aspect-ratio:9/16}
 .wedding-film-row-feature .film{aspect-ratio:9/16}
 .wedding-film-row-feature .wedding-film:nth-child(2) .film video{object-position:center}
+/* Films added after the curated rows keep their own shape and never grow taller than the screen. */
+.wedding-film-row-added{align-items:start}
+.wedding-film-row-added .wedding-film{justify-self:center}
 @media(max-width:700px){.wedding-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.wedding-film-row,.wedding-film-row-feature{grid-template-columns:1fr;gap:30px}.wedding-film-row-feature .wedding-film:nth-child(2) .film{aspect-ratio:16/9}}
 @media(max-width:430px){.wedding-photo-grid{grid-template-columns:1fr}}
 
