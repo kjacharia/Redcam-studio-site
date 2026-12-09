@@ -1,3 +1,29 @@
+# RedCam Studio website source
+
+This repository contains the code and default catalog for [RedCam Studio](https://redcam-studio.salty-peony-8406.chatgpt.site), matching Site source commit `6c58cc38f78b394a614b1879cfaf69ad40eb68dd` (version 6).
+
+The portfolio photos and videos are not included here yet. They remain in the published Site. To run this checkout with the original visual content, obtain those media assets from the Site owner and place them in `public/media/`. The deployed editor's D1 and R2 records are not part of source control.
+
+---
+
+# RedCam Studio website
+
+Source for the published [RedCam Studio Site](https://redcam-studio.salty-peony-8406.chatgpt.site). This repository mirrors Site source commit `6c58cc38f78b394a614b1879cfaf69ad40eb68dd` (version 6).
+
+## Restore the complete media directory
+
+Two videos exceed the GitHub connector's single-file upload limit. Their bytes are stored in numbered files under `media-parts/`. After cloning, run:
+
+```sh
+node scripts/restore-large-media.mjs
+```
+
+The script reconstructs `public/media/A51.mp4` and `public/media/A53.mp4` and verifies SHA-256 checksums. Every other image and video is present at its normal path. Then install dependencies with `pnpm install` and run `pnpm build`.
+
+The live Site also uses Cloudflare D1 for optional editor changes and R2 for uploaded media. Those runtime records are separate from source control; the default portfolio shown on the Site is in `lib/default-catalog.json`.
+
+---
+
 # vinext-starter
 
 A clean full-stack starter running on [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and Drizzle support.

@@ -1,0 +1,997 @@
+{
+  "revision": 0,
+  "settings": {
+    "heroVideo": "/media/A52-entrance.mp4",
+    "heroPoster": "/media/A52-poster.webp",
+    "about": "RedCam Studio creates photography and films across fashion, weddings, portraits and events. Based in Karachi and Hyderabad, we work across Pakistan.",
+    "phones": [
+      "0336-2645456",
+      "0344-0037373"
+    ],
+    "karachi": "Office 105, 3-C, 7th Lane, Zamzama Commercial, Karachi",
+    "hyderabad": "Office 1, Royal Enclave, Main Jamshoro Road, Hyderabad"
+  },
+  "projects": [
+    {
+      "id": "project-01",
+      "category": "fashion",
+      "title": "Outdoor fashion / portrait film",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A52",
+          "kind": "video",
+          "src": "/media/A52.mp4",
+          "poster": "/media/A52-poster.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "Outdoor fashion / portrait film — film 1",
+          "originalName": "SaveInta.com_AQOW_ZXbitz9Qh3hXjPpnt5kZzWLzR5BqqdyozY1ppPUik6fxwmv6jddW7o41yYRhPm9Gv0vLZMayygbZcTz7mc3nU4HS2OPPWqm6ig.mp4"
+        }
+      ]
+    },
+    {
+      "id": "project-02",
+      "category": "fashion",
+      "title": "Coastal fashion",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A45",
+          "kind": "video",
+          "src": "/media/A45.mp4",
+          "poster": "/media/A45-poster.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "Coastal fashion — film 1",
+          "originalName": "SaveInta.com_AQN-hAKGmFsvVAX_jswInQaI6Eju9GOzuX1rUCxcP5YkYlFiH3tyxPbaFcfRLL8iW4klxfbmLQlwniYvCxYnLX3aOKSon2hXID6SQUk.mp4"
+        }
+      ]
+    },
+    {
+      "id": "project-03",
+      "category": "fashion",
+      "title": "Outdoor formalwear",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A54",
+          "kind": "video",
+          "src": "/media/A54.mp4",
+          "poster": "/media/A54-poster.webp",
+          "width": 720,
+          "height": 1280,
+          "alt": "Outdoor formalwear — film 1",
+          "originalName": "SaveInta.com_AQOtjRmSHMGu90qYl7VyZxUgznYg7yLlwF-X9NpSXPTNUpKTXG2n09l59tpiCyMAamDEOObOeXOYayd9V3WeN8BPn1rdr54H20a6pYo.mp4"
+        }
+      ]
+    },
+    {
+      "id": "project-04",
+      "category": "fashion",
+      "title": "Tailored in mustard",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A03",
+          "kind": "image",
+          "src": "/media/A03.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Tailored in mustard — photograph 1",
+          "originalName": "1791160396992.publer.com.jpg"
+        },
+        {
+          "id": "A04",
+          "kind": "image",
+          "src": "/media/A04.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Tailored in mustard — photograph 2",
+          "originalName": "1791160397990.publer.com.jpg"
+        },
+        {
+          "id": "A05",
+          "kind": "image",
+          "src": "/media/A05.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Tailored in mustard — photograph 3",
+          "originalName": "1791160398994.publer.com.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-05",
+      "category": "fashion",
+      "title": "Everyday motion",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A06",
+          "kind": "image",
+          "src": "/media/A06.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Everyday motion — photograph 1",
+          "originalName": "1791160693764.publer.com.jpg"
+        },
+        {
+          "id": "A07",
+          "kind": "image",
+          "src": "/media/A07.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Everyday motion — photograph 2",
+          "originalName": "1791160694769.publer.com.jpg"
+        },
+        {
+          "id": "A08",
+          "kind": "image",
+          "src": "/media/A08.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Everyday motion — photograph 3",
+          "originalName": "1791160695761.publer.com.jpg"
+        },
+        {
+          "id": "A09",
+          "kind": "image",
+          "src": "/media/A09.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Everyday motion — photograph 4",
+          "originalName": "1791160696761.publer.com.jpg"
+        },
+        {
+          "id": "A10",
+          "kind": "image",
+          "src": "/media/A10.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Everyday motion — photograph 5",
+          "originalName": "1791160697764.publer.com.jpg"
+        },
+        {
+          "id": "A11",
+          "kind": "image",
+          "src": "/media/A11.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Everyday motion — photograph 6",
+          "originalName": "1791160698770.publer.com.jpg"
+        },
+        {
+          "id": "A12",
+          "kind": "image",
+          "src": "/media/A12.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Everyday motion — photograph 7",
+          "originalName": "1791160699765.publer.com.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-06",
+      "category": "fashion",
+      "title": "Pink florals",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "B05",
+          "kind": "image",
+          "src": "/media/B05.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Pink florals — photograph 1",
+          "originalName": "SaveInta.com_649589998_17940428532162543_4067298868010287490_n.jpg"
+        },
+        {
+          "id": "B28",
+          "kind": "image",
+          "src": "/media/B28.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Pink florals — photograph 2",
+          "originalName": "SaveInta.com_655003610_18119449906713915_1309598401328732313_n.jpg"
+        },
+        {
+          "id": "B35",
+          "kind": "image",
+          "src": "/media/B35.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Pink florals — photograph 3",
+          "originalName": "SaveInta.com_656749797_18062002334442900_4034061102695245834_n.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-07",
+      "category": "fashion",
+      "title": "Garden pastels",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "B10",
+          "kind": "image",
+          "src": "/media/B10.webp",
+          "width": 1440,
+          "height": 1440,
+          "alt": "Garden pastels — photograph 1",
+          "originalName": "SaveInta.com_652683147_18093854747038689_8691682472191280515_n.jpg"
+        },
+        {
+          "id": "B11",
+          "kind": "image",
+          "src": "/media/B11.webp",
+          "width": 1440,
+          "height": 1440,
+          "alt": "Garden pastels — photograph 2",
+          "originalName": "SaveInta.com_652767431_17967138534004801_5726211638017786831_n.jpg"
+        },
+        {
+          "id": "B34",
+          "kind": "image",
+          "src": "/media/B34.webp",
+          "width": 1440,
+          "height": 1440,
+          "alt": "Garden pastels — photograph 3",
+          "originalName": "SaveInta.com_656294573_18107088445857502_2601959240471998217_n.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-08",
+      "category": "fashion",
+      "title": "Printed silhouettes",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "B18",
+          "kind": "image",
+          "src": "/media/B18.webp",
+          "width": 1440,
+          "height": 948,
+          "alt": "Printed silhouettes — photograph 1",
+          "originalName": "SaveInta.com_654005161_18057333257447295_6745718796035560082_n.jpg"
+        },
+        {
+          "id": "B31",
+          "kind": "image",
+          "src": "/media/B31.webp",
+          "width": 1440,
+          "height": 948,
+          "alt": "Printed silhouettes — photograph 2",
+          "originalName": "SaveInta.com_655644356_18066213437320999_3355237155177192323_n.jpg"
+        },
+        {
+          "id": "B33",
+          "kind": "image",
+          "src": "/media/B33.webp",
+          "width": 1440,
+          "height": 948,
+          "alt": "Printed silhouettes — photograph 3",
+          "originalName": "SaveInta.com_656279547_18104209994506488_9192552600480187367_n.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-09",
+      "category": "fashion",
+      "title": "Gold & green",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "B09",
+          "kind": "image",
+          "src": "/media/B09.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Gold & green — photograph 1",
+          "originalName": "SaveInta.com_652615670_18071792744558968_5004968188585626393_n.jpg"
+        },
+        {
+          "id": "B17",
+          "kind": "image",
+          "src": "/media/B17.webp",
+          "width": 1440,
+          "height": 1799,
+          "alt": "Gold & green — photograph 2",
+          "originalName": "SaveInta.com_653960307_18077243456389148_1106192845052093148_n.jpg"
+        },
+        {
+          "id": "B26",
+          "kind": "image",
+          "src": "/media/B26.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Gold & green — photograph 3",
+          "originalName": "SaveInta.com_654725652_18073926608550351_2382399516923344808_n.jpg"
+        },
+        {
+          "id": "B30",
+          "kind": "image",
+          "src": "/media/B30.webp",
+          "width": 1440,
+          "height": 1799,
+          "alt": "Gold & green — photograph 4",
+          "originalName": "SaveInta.com_655192560_18084199670598623_1159768011001530266_n.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-10",
+      "category": "fashion",
+      "title": "Burgundy tailoring",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "B08",
+          "kind": "image",
+          "src": "/media/B08.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Burgundy tailoring — photograph 1",
+          "originalName": "SaveInta.com_651991631_18066395036304172_4708534205060960080_n.jpg"
+        },
+        {
+          "id": "B19",
+          "kind": "image",
+          "src": "/media/B19.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Burgundy tailoring — photograph 2",
+          "originalName": "SaveInta.com_654034103_18070617539235037_6091287233256054504_n.jpg"
+        },
+        {
+          "id": "B37",
+          "kind": "image",
+          "src": "/media/B37.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Burgundy tailoring — photograph 3",
+          "originalName": "SaveInta.com_657399157_18098375147314450_4675535753612539469_n.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-11",
+      "category": "fashion",
+      "title": "Women’s catalogue",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "B04",
+          "kind": "image",
+          "src": "/media/B04.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Women’s catalogue — photograph 1",
+          "originalName": "SaveInta.com_649516231_17928729678215030_8784302119304793219_n.jpg"
+        },
+        {
+          "id": "B06",
+          "kind": "image",
+          "src": "/media/B06.webp",
+          "width": 1440,
+          "height": 1799,
+          "alt": "Women’s catalogue — photograph 2",
+          "originalName": "SaveInta.com_650757031_17944166730135945_7494082685318510616_n.jpg"
+        },
+        {
+          "id": "B07",
+          "kind": "image",
+          "src": "/media/B07.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Women’s catalogue — photograph 3",
+          "originalName": "SaveInta.com_651495078_17939758785168091_3900663107789327072_n.jpg"
+        },
+        {
+          "id": "B12",
+          "kind": "image",
+          "src": "/media/B12.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Women’s catalogue — photograph 4",
+          "originalName": "SaveInta.com_652833809_18039176666765438_5354587899846015363_n.jpg"
+        },
+        {
+          "id": "B20",
+          "kind": "image",
+          "src": "/media/B20.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Women’s catalogue — photograph 5",
+          "originalName": "SaveInta.com_654189124_18171937462360657_4660196440872635215_n.jpg"
+        },
+        {
+          "id": "B21",
+          "kind": "image",
+          "src": "/media/B21.webp",
+          "width": 1440,
+          "height": 1799,
+          "alt": "Women’s catalogue — photograph 6",
+          "originalName": "SaveInta.com_654281997_18164336326414576_6555819519751063988_n.jpg"
+        },
+        {
+          "id": "B27",
+          "kind": "image",
+          "src": "/media/B27.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Women’s catalogue — photograph 7",
+          "originalName": "SaveInta.com_654991228_18040676873769582_7528825062671491730_n.jpg"
+        },
+        {
+          "id": "B29",
+          "kind": "image",
+          "src": "/media/B29.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Women’s catalogue — photograph 8",
+          "originalName": "SaveInta.com_655046920_18082819922052678_6737364026760055442_n.jpg"
+        },
+        {
+          "id": "B32",
+          "kind": "image",
+          "src": "/media/B32.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Women’s catalogue — photograph 9",
+          "originalName": "SaveInta.com_656268699_18124906267602340_7538436997900829003_n.jpg"
+        },
+        {
+          "id": "B36",
+          "kind": "image",
+          "src": "/media/B36.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Women’s catalogue — photograph 10",
+          "originalName": "SaveInta.com_657229464_17990408084775863_5605586950467970455_n.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-12",
+      "category": "fashion",
+      "title": "Abaya catalogue",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A20",
+          "kind": "image",
+          "src": "/media/A20.webp",
+          "width": 1080,
+          "height": 1435,
+          "alt": "Abaya catalogue — photograph 1",
+          "originalName": "1791160778972.publer.com.jpg"
+        },
+        {
+          "id": "A21",
+          "kind": "image",
+          "src": "/media/A21.webp",
+          "width": 1080,
+          "height": 1435,
+          "alt": "Abaya catalogue — photograph 2",
+          "originalName": "1791160779981.publer.com.jpg"
+        },
+        {
+          "id": "A22",
+          "kind": "image",
+          "src": "/media/A22.webp",
+          "width": 1080,
+          "height": 1435,
+          "alt": "Abaya catalogue — photograph 3",
+          "originalName": "1791160780981.publer.com.jpg"
+        },
+        {
+          "id": "A23",
+          "kind": "image",
+          "src": "/media/A23.webp",
+          "width": 1080,
+          "height": 1435,
+          "alt": "Abaya catalogue — photograph 4",
+          "originalName": "1791160830753.publer.com.jpg"
+        },
+        {
+          "id": "A24",
+          "kind": "image",
+          "src": "/media/A24.webp",
+          "width": 1080,
+          "height": 1435,
+          "alt": "Abaya catalogue — photograph 5",
+          "originalName": "1791160831754.publer.com.jpg"
+        },
+        {
+          "id": "A25",
+          "kind": "image",
+          "src": "/media/A25.webp",
+          "width": 1080,
+          "height": 1435,
+          "alt": "Abaya catalogue — photograph 6",
+          "originalName": "1791160832766.publer.com.jpg"
+        },
+        {
+          "id": "A26",
+          "kind": "image",
+          "src": "/media/A26.webp",
+          "width": 1080,
+          "height": 1435,
+          "alt": "Abaya catalogue — photograph 7",
+          "originalName": "1791160833767.publer.com.jpg"
+        },
+        {
+          "id": "A27",
+          "kind": "image",
+          "src": "/media/A27.webp",
+          "width": 1080,
+          "height": 1435,
+          "alt": "Abaya catalogue — photograph 8",
+          "originalName": "1791160834760.publer.com.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-13",
+      "category": "documentaries",
+      "title": "International Women’s Day / Feroze1888",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A53",
+          "kind": "video",
+          "src": "/media/A53.mp4",
+          "poster": "/media/A53-poster.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "International Women’s Day / Feroze1888 — film 1",
+          "originalName": "SaveInta.com_AQOWkEmcEFUNdZ6Lhs5ADRqnj_s1ZvthOePdADRDZLB5dY_wKvgDz_ynfOYkBwbUGLUV176Hezbo-eq7Hn4p9tHn1fi8AFcV76Mxw1w.mp4"
+        }
+      ]
+    },
+    {
+      "id": "project-14",
+      "category": "weddings",
+      "title": "Red bridal portraits",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A01",
+          "kind": "image",
+          "src": "/media/A01.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Red bridal portraits — photograph 1",
+          "originalName": "1791160293607.publer.com.jpg"
+        },
+        {
+          "id": "A02",
+          "kind": "image",
+          "src": "/media/A02.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Red bridal portraits — photograph 2",
+          "originalName": "1791160378158.publer.com.jpg"
+        },
+        {
+          "id": "B14",
+          "kind": "image",
+          "src": "/media/B14.webp",
+          "width": 1440,
+          "height": 1799,
+          "alt": "Red bridal portraits — photograph 3",
+          "originalName": "SaveInta.com_653487808_18109164202765651_1258403857809597663_n.jpg"
+        },
+        {
+          "id": "B23",
+          "kind": "image",
+          "src": "/media/B23.webp",
+          "width": 1440,
+          "height": 1799,
+          "alt": "Red bridal portraits — photograph 4",
+          "originalName": "SaveInta.com_654560763_18109649269826504_8882030861414592358_n.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-15",
+      "category": "weddings",
+      "title": "Bridal in warm light",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A41",
+          "kind": "image",
+          "src": "/media/A41.webp",
+          "width": 640,
+          "height": 1137,
+          "alt": "Bridal in warm light — photograph 1",
+          "originalName": "779728928_18022461629883837_6676281625319994912_n.jpg"
+        },
+        {
+          "id": "B01",
+          "kind": "image",
+          "src": "/media/B01.webp",
+          "width": 1440,
+          "height": 1799,
+          "alt": "Bridal in warm light — photograph 2",
+          "originalName": "SaveInta.com_625049416_18085577194905116_5047599606624537775_n.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-16",
+      "category": "weddings",
+      "title": "Teal wedding story",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A42",
+          "kind": "image",
+          "src": "/media/A42.webp",
+          "width": 640,
+          "height": 1137,
+          "alt": "Teal wedding story — photograph 1",
+          "originalName": "780180247_18022469204883837_4615078139365341519_n.jpg"
+        },
+        {
+          "id": "A43",
+          "kind": "image",
+          "src": "/media/A43.webp",
+          "width": 640,
+          "height": 1137,
+          "alt": "Teal wedding story — photograph 2",
+          "originalName": "780210502_18022463603883837_5833868587025194254_n.jpg"
+        },
+        {
+          "id": "A51",
+          "kind": "video",
+          "src": "/media/A51.mp4",
+          "poster": "/media/A51-poster.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "Teal wedding story — film 3",
+          "originalName": "SaveInta.com_AQNzJwJcwqQ5LnEUxR3X-raQU21eOOtS1A83WohJLu6HZSl3hL810AjXwcPw3YtK1j7YmP-cSkfyEshN5HUuVw5oVPIu-Xm8tKdDD6A.mp4"
+        }
+      ]
+    },
+    {
+      "id": "project-17",
+      "category": "weddings",
+      "title": "A wedding in red",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A49",
+          "kind": "video",
+          "src": "/media/A49.mp4",
+          "poster": "/media/A49-poster.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "A wedding in red — film 1",
+          "originalName": "SaveInta.com_AQNnNXL7eeJTVRnFbvU62U3nqLywoz8q23DEFbKM4VRLHl00LvgzIGp2-RFc_ijCvUURyP4rZ4tq1XbeN9XtOfMz.mp4"
+        }
+      ]
+    },
+    {
+      "id": "project-18",
+      "category": "weddings",
+      "title": "Bridal outdoors",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A48",
+          "kind": "video",
+          "src": "/media/A48.mp4",
+          "poster": "/media/A48-poster.webp",
+          "width": 720,
+          "height": 1280,
+          "alt": "Bridal outdoors — film 1",
+          "originalName": "SaveInta.com_AQNjJhS1ya7DactBBQXpqeIMi_npwrrVfXP0Ti6HMEsnv8w9gfqcb9cZbwaldrdYlKDMrLfw6CbYmsCjgZsrvZPY3212i80vi4vALxg.mp4"
+        }
+      ]
+    },
+    {
+      "id": "project-19",
+      "category": "weddings",
+      "title": "The groom’s party",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A50",
+          "kind": "video",
+          "src": "/media/A50.mp4",
+          "poster": "/media/A50-poster.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "The groom’s party — film 1",
+          "originalName": "SaveInta.com_AQNo9hd_TkeJIx30Nt_FC0SUaGX204ivpAnHf56CQwkZY-I2OuXuQvv-ONOiV7YZnzSi1DdYvlHQ6L0Id0WOSvzx.mp4"
+        }
+      ]
+    },
+    {
+      "id": "project-20",
+      "category": "portraits",
+      "title": "Colour & shadow",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A29",
+          "kind": "image",
+          "src": "/media/A29.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Colour & shadow — photograph 1",
+          "originalName": "1791161392893.publer.com.jpg"
+        },
+        {
+          "id": "A30",
+          "kind": "image",
+          "src": "/media/A30.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Colour & shadow — photograph 2",
+          "originalName": "1791161404332.publer.com.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-21",
+      "category": "portraits",
+      "title": "Black hat",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "B02",
+          "kind": "image",
+          "src": "/media/B02.webp",
+          "width": 1080,
+          "height": 1080,
+          "alt": "Black hat — photograph 1",
+          "originalName": "SaveInta.com_649235818_17953036059086850_7341085221772454904_n (1).jpg"
+        },
+        {
+          "id": "B39",
+          "kind": "image",
+          "src": "/media/B39.webp",
+          "width": 1440,
+          "height": 1440,
+          "alt": "Black hat — photograph 2",
+          "originalName": "SaveInta.com_657846948_18136291069517195_9021724709660942718_n.jpg"
+        },
+        {
+          "id": "B40",
+          "kind": "image",
+          "src": "/media/B40.webp",
+          "width": 1440,
+          "height": 1440,
+          "alt": "Black hat — photograph 3",
+          "originalName": "SaveInta.com_670266443_18520825417076028_5137636868057856763_n.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-22",
+      "category": "portraits",
+      "title": "Gel-lit portraits",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "B13",
+          "kind": "image",
+          "src": "/media/B13.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Gel-lit portraits — photograph 1",
+          "originalName": "SaveInta.com_652859120_18074068178170433_3010625641611015442_n.jpg"
+        },
+        {
+          "id": "B15",
+          "kind": "image",
+          "src": "/media/B15.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Gel-lit portraits — photograph 2",
+          "originalName": "SaveInta.com_653867129_18118838239618611_3548358797607462344_n (1).jpg"
+        },
+        {
+          "id": "B38",
+          "kind": "image",
+          "src": "/media/B38.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Gel-lit portraits — photograph 3",
+          "originalName": "SaveInta.com_657683536_18317735569269431_6559301882725828389_n.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-23",
+      "category": "portraits",
+      "title": "Creative portraits",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "B22",
+          "kind": "image",
+          "src": "/media/B22.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Creative portraits — photograph 1",
+          "originalName": "SaveInta.com_654381507_18070398644543888_6340663171467233516_n.jpg"
+        },
+        {
+          "id": "B24",
+          "kind": "image",
+          "src": "/media/B24.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Creative portraits — photograph 2",
+          "originalName": "SaveInta.com_654651265_18155024419448040_7638007935996312145_n.jpg"
+        },
+        {
+          "id": "B25",
+          "kind": "image",
+          "src": "/media/B25.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Creative portraits — photograph 3",
+          "originalName": "SaveInta.com_654651577_18131124133531116_5199790252571345128_n.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-24",
+      "category": "portraits",
+      "title": "Child outdoors",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A28",
+          "kind": "image",
+          "src": "/media/A28.webp",
+          "width": 1440,
+          "height": 810,
+          "alt": "Child outdoors — photograph 1",
+          "originalName": "1791161134177.publer.com.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-25",
+      "category": "events",
+      "title": "Children Parliament / TEA",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A31",
+          "kind": "image",
+          "src": "/media/A31.webp",
+          "width": 1500,
+          "height": 2000,
+          "alt": "Children Parliament / TEA — photograph 1",
+          "originalName": "1791161712754.publer.com.jpg"
+        },
+        {
+          "id": "A32",
+          "kind": "image",
+          "src": "/media/A32.webp",
+          "width": 1500,
+          "height": 2000,
+          "alt": "Children Parliament / TEA — photograph 2",
+          "originalName": "1791161713759.publer.com.jpg"
+        },
+        {
+          "id": "A33",
+          "kind": "image",
+          "src": "/media/A33.webp",
+          "width": 1500,
+          "height": 2000,
+          "alt": "Children Parliament / TEA — photograph 3",
+          "originalName": "1791161714765.publer.com.jpg"
+        },
+        {
+          "id": "A34",
+          "kind": "image",
+          "src": "/media/A34.webp",
+          "width": 1500,
+          "height": 2000,
+          "alt": "Children Parliament / TEA — photograph 4",
+          "originalName": "1791161715763.publer.com.jpg"
+        },
+        {
+          "id": "A35",
+          "kind": "image",
+          "src": "/media/A35.webp",
+          "width": 1500,
+          "height": 2000,
+          "alt": "Children Parliament / TEA — photograph 5",
+          "originalName": "1791161717608.publer.com.jpg"
+        },
+        {
+          "id": "A36",
+          "kind": "image",
+          "src": "/media/A36.webp",
+          "width": 1500,
+          "height": 2000,
+          "alt": "Children Parliament / TEA — photograph 6",
+          "originalName": "1791161719495.publer.com.jpg"
+        },
+        {
+          "id": "A37",
+          "kind": "image",
+          "src": "/media/A37.webp",
+          "width": 1500,
+          "height": 2000,
+          "alt": "Children Parliament / TEA — photograph 7",
+          "originalName": "1791161721271.publer.com.jpg"
+        },
+        {
+          "id": "A38",
+          "kind": "image",
+          "src": "/media/A38.webp",
+          "width": 1500,
+          "height": 2000,
+          "alt": "Children Parliament / TEA — photograph 8",
+          "originalName": "1791161723190.publer.com.jpg"
+        },
+        {
+          "id": "A39",
+          "kind": "image",
+          "src": "/media/A39.webp",
+          "width": 1500,
+          "height": 2000,
+          "alt": "Children Parliament / TEA — photograph 9",
+          "originalName": "1791161724615.publer.com.jpg"
+        }
+      ]
+    },
+    {
+      "id": "project-26",
+      "category": "events",
+      "title": "Event highlights",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "A46",
+          "kind": "video",
+          "src": "/media/A46.mp4",
+          "poster": "/media/A46-poster.webp",
+          "width": 720,
+          "height": 1280,
+          "alt": "Event highlights — film 1",
+          "originalName": "SaveInta.com_AQN38H4HbcdU9_5obYXjExW-NlKKmmNeNwO7iDGAaOCd8xmUDR7PFwY88WsIHo4hnAeqq5xsAqr8w9Y6PAlbDu7wRiaRG5ORHXxn9eo.mp4"
+        }
+      ]
+    }
+  ]
+}
