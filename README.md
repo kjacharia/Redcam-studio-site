@@ -1,6 +1,6 @@
 # RedCam Studio website
 
-Source and media for the [published RedCam Studio site](https://redcam-studio.salty-peony-8406.chatgpt.site), source commit `903764e85b910a2d4b016602c88d2464b4ab5530` (version 13). The catalog, category ordering and captions are in `lib/default-catalog.json`; the presentation and video playback are in `app/portfolio.tsx` and `app/globals.css`.
+Source and media for the [published RedCam Studio site](https://redcam-studio.salty-peony-8406.chatgpt.site), source commit `db0363dc66e3e1ad320b27aede99d578b6620315` (version 15). The catalog, category ordering and captions are in `lib/default-catalog.json`; the presentation and video playback are in `app/portfolio.tsx` and `app/globals.css`.
 
 ## Restore five large video files
 
