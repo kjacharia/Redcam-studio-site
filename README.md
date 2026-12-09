@@ -1,6 +1,6 @@
 # RedCam Studio website source
 
-This repository contains the code and default catalog for [RedCam Studio](https://redcam-studio.salty-peony-8406.chatgpt.site), matching Site source commit `6c58cc38f78b394a614b1879cfaf69ad40eb68dd` (version 6).
+This repository contains the code and default catalog for [RedCam Studio](https://redcam-studio.salty-peony-8406.chatgpt.site), matching Site source commit `8f8a7647a67449e4f3c84f4588b261ba26d9b902` (version 7).
 
 The portfolio photos and videos are not included here yet. They remain in the published Site. To run this checkout with the original visual content, obtain those media assets from the Site owner and place them in `public/media/`. The deployed editor's D1 and R2 records are not part of source control.
 
