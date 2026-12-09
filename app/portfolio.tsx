@@ -12,6 +12,20 @@ export default function Portfolio({catalog,view="home",preview=false}:{catalog:C
  const weddingFilms=projects.flatMap(p=>p.media.filter(m=>m.kind==="video").map(m=>({project:p,media:m})));
  const label=(c:Category)=>catalog.settings.categoryLabels?.[c]||c;
  useEffect(()=>{const prefers=window.matchMedia("(prefers-reduced-motion: reduce)").matches;if(prefers){setPaused(true);video.current?.pause();}},[]);
+ useEffect(()=>{
+  const pauseOtherVideos=(event:Event)=>{
+   const playing=event.target;
+   if(!(playing instanceof HTMLVideoElement))return;
+   document.querySelectorAll("video").forEach(other=>{
+    if(other!==playing&&!other.paused)other.pause();
+   });
+   if(video.current&&video.current!==playing)setPaused(true);
+   if(video.current===playing)setPaused(false);
+  };
+  // Media play events do not bubble; capture also covers the lightbox and editor preview.
+  document.addEventListener("play",pauseOtherVideos,true);
+  return()=>document.removeEventListener("play",pauseOtherVideos,true);
+ },[]);
  useEffect(()=>{if(menu)menuDialog.current?.showModal();else menuDialog.current?.close();},[menu]);
  useEffect(()=>{if(lightbox!==null)imageDialog.current?.showModal();else imageDialog.current?.close();},[lightbox]);
  useEffect(()=>{document.body.style.overflow=menu||lightbox!==null?"hidden":"";return()=>{document.body.style.overflow="";};},[menu,lightbox]);
