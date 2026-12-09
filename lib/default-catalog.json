@@ -696,7 +696,7 @@
     {
       "id": "project-18",
       "category": "weddings",
-      "title": "Bridal outdoors",
+      "title": "The Bride in Bloom",
       "description": "",
       "visible": true,
       "media": [
@@ -990,6 +990,114 @@
           "height": 1280,
           "alt": "Event highlights — film 1",
           "originalName": "SaveInta.com_AQN38H4HbcdU9_5obYXjExW-NlKKmmNeNwO7iDGAaOCd8xmUDR7PFwY88WsIHo4hnAeqq5xsAqr8w9Y6PAlbDu7wRiaRG5ORHXxn9eo.mp4"
+        }
+      ]
+    },
+    {
+      "id": "project-27",
+      "category": "weddings",
+      "title": "A Moment to Remember",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "W01",
+          "kind": "video",
+          "src": "/media/W01-final.mp4",
+          "poster": "/media/W01-final-poster.webp",
+          "width": 1080,
+          "height": 1920,
+          "alt": "A Moment to Remember"
+        }
+      ]
+    },
+    {
+      "id": "project-28",
+      "category": "weddings",
+      "title": "Love in Motion",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "W02",
+          "kind": "video",
+          "src": "/media/W02-reel.mp4",
+          "poster": "/media/W02-reel-poster.webp",
+          "width": 1080,
+          "height": 1920,
+          "alt": "Love in Motion"
+        }
+      ]
+    },
+    {
+      "id": "project-29",
+      "category": "weddings",
+      "title": "Akash & Sanjna: The Beginning",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "W03",
+          "kind": "video",
+          "src": "/media/W03-akash-sanjna.mp4",
+          "poster": "/media/W03-akash-sanjna-poster.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Akash & Sanjna: The Beginning"
+        }
+      ]
+    },
+    {
+      "id": "project-30",
+      "category": "weddings",
+      "title": "Forever in Frames",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "W04",
+          "kind": "video",
+          "src": "/media/W04-reel-two.mp4",
+          "poster": "/media/W04-reel-two-poster.webp",
+          "width": 1080,
+          "height": 1920,
+          "alt": "Forever in Frames"
+        }
+      ]
+    },
+    {
+      "id": "project-31",
+      "category": "weddings",
+      "title": "Sanjna & Akash: A Love Story",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "W05",
+          "kind": "video",
+          "src": "/media/W05-sanjna-akash.mp4",
+          "poster": "/media/W05-sanjna-akash-poster.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Sanjna & Akash: A Love Story"
+        }
+      ]
+    },
+    {
+      "id": "project-32",
+      "category": "weddings",
+      "title": "The First Glimpse",
+      "description": "",
+      "visible": true,
+      "media": [
+        {
+          "id": "W06",
+          "kind": "video",
+          "src": "/media/W06-teaser.mp4",
+          "poster": "/media/W06-teaser-poster.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": "The First Glimpse"
         }
       ]
     }

@@ -44,3 +44,10 @@ next-env.d.ts
 /.codex/
 /outputs/
 /work/
+
+# Restored from verified media-parts; keep parts in Git.
+/public/media/A51.mp4
+/public/media/A53.mp4
+/public/media/W03-akash-sanjna.mp4
+/public/media/W05-sanjna-akash.mp4
+/public/media/W06-teaser.mp4
