@@ -48,5 +48,5 @@ for (const [name, count, expected] of videos) {
   const actual = hash.digest("hex");
   if (actual !== expected) { unlinkSync(temp); throw new Error(name + " checksum mismatch: " + actual); }
   renameSync(temp, target);
-  process.stdout.write("Restored " + target + " (SHA-256 verified)\\n");
+  process.stdout.write("Restored " + target + " (SHA-256 verified)\n");
 }
