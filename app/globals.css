@@ -36,16 +36,13 @@
 .wedding-film-section h2{font-family:var(--heading);font-size:30px;font-weight:400;letter-spacing:.07em;margin-bottom:28px}
 .wedding-film-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-bottom:40px}
 .wedding-film-row:has(>figure:only-child){grid-template-columns:1fr}
-.wedding-film-row-feature{grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,3fr)}
+.wedding-film-row-feature{grid-template-columns:repeat(3,minmax(0,1fr))}
 .wedding-film .film{aspect-ratio:16/9;background:#101010}
 .wedding-film .film video{display:block;width:100%;height:100%;max-height:none;object-fit:cover}
 .wedding-film-row-portraits .film{aspect-ratio:9/16}
-.wedding-film-row-feature .wedding-film{display:flex;flex-direction:column}
-.wedding-film-row-feature .film{flex:1;min-height:0;aspect-ratio:auto}
-.wedding-film-row-feature .wedding-film:first-child .film,
-.wedding-film-row-feature .wedding-film:last-child .film{aspect-ratio:9/16}
+.wedding-film-row-feature .film{aspect-ratio:9/16}
 .wedding-film-row-feature .wedding-film:nth-child(2) .film video{object-position:center}
-@media(max-width:700px){.wedding-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.wedding-film-row,.wedding-film-row-feature{grid-template-columns:1fr;gap:30px}.wedding-film-row-feature .film{flex:none;aspect-ratio:16/9}.wedding-film-row-feature .wedding-film:first-child .film,.wedding-film-row-feature .wedding-film:last-child .film{aspect-ratio:9/16}}
+@media(max-width:700px){.wedding-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.wedding-film-row,.wedding-film-row-feature{grid-template-columns:1fr;gap:30px}.wedding-film-row-feature .wedding-film:nth-child(2) .film{aspect-ratio:16/9}}
 @media(max-width:430px){.wedding-photo-grid{grid-template-columns:1fr}}
 
 /* Give every film a clear fullscreen action; the fullscreen player shows the entire frame. */
