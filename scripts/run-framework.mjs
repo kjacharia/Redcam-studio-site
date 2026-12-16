@@ -6,6 +6,16 @@ const [command, ...args] = process.argv.slice(2);
 if (!["dev", "build"].includes(command)) throw new Error("Expected dev or build.");
 const managedLinux = readExecutionProfile() === "managed-linux";
 
+if (command === "build") {
+  // The five largest films are kept in Git as split parts. Rebuild them into
+  // public/media before every build so a deploy never ships without them.
+  const restore = spawnSync(process.execPath, [
+    fileURLToPath(new URL("./restore-large-media.mjs", import.meta.url)),
+  ], { stdio: "inherit", cwd: fileURLToPath(new URL("..", import.meta.url)) });
+  if (restore.error) throw restore.error;
+  if (restore.status !== 0) process.exit(restore.status ?? 1);
+}
+
 if (managedLinux && command === "build") {
   const result = spawnSync("bash", [
     fileURLToPath(new URL("./build-verified.sh", import.meta.url)), ...args,
