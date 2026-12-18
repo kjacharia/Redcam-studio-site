@@ -23,6 +23,14 @@ const eslintConfig = defineConfig([
       "react-hooks/set-state-in-effect": "off",
     },
   },
+  {
+    rules: {
+      // The Site navigates with full page loads on purpose: /studio-edit has
+      // to reach the ChatGPT sign-in redirect, and the portfolio's own menu
+      // uses window.location. Plain <a> links match that behaviour.
+      "@next/next/no-html-link-for-pages": "off",
+    },
+  },
 ]);
 
 export default eslintConfig;
